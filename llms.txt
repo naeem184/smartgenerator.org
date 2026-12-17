@@ -2,7 +2,7 @@
 
 > Free online generators and tools that run in your browser: random pickers, text and font styles, name ideas, QR codes and barcodes, charts, games and more. No sign-up. What you type stays on your device.
 
-SmartGenerator.org has 46 tools in 10 groups. Every tool page puts the working tool first, then a plain-English guide with the formula, worked examples, tips, FAQ and a short disclaimer. Results can be copied or saved as PNG, PDF, SVG or TXT where it makes sense. Tools do not use AI or secret data: they use simple formulas and word lists, which each page explains.
+SmartGenerator.org has 50 tools in 10 groups. Every tool page puts the working tool first, then a plain-English guide with the formula, worked examples, tips, FAQ and a short disclaimer. Results can be copied or saved as PNG, PDF, SVG or TXT where it makes sense. Tools do not use AI or secret data: they use simple formulas and word lists, which each page explains.
 
 ## Tools
 
@@ -18,6 +18,7 @@ SmartGenerator.org has 46 tools in 10 groups. Every tool page puts the working t
 - [Random Object Generator](https://smartgenerator.org/tools/random-object-generator/): Pick random everyday objects for drawing, writing and games.
 - [Random Date Generator](https://smartgenerator.org/tools/random-date-generator/): Pick random dates between any two dates.
 - [Number Generator Wheel](https://smartgenerator.org/tools/number-generator-wheel/): Spin a wheel for a random number or a name.
+- [Animal Generator](https://smartgenerator.org/tools/animal-generator/): Pick a random animal from 100 animals.
 
 ### Text & Font Generators
 - [All text & font generators](https://smartgenerator.org/category/text/): Turn plain words into stylish text for bios, names and posts.
@@ -49,6 +50,7 @@ SmartGenerator.org has 46 tools in 10 groups. Every tool page puts the working t
 - [Band Name Generator](https://smartgenerator.org/tools/band-name-generator/): Get cool and catchy band name ideas in one click.
 - [Superhero Name Generator](https://smartgenerator.org/tools/superhero-name-generator/): Get cool superhero names with a power idea.
 - [City Name Generator](https://smartgenerator.org/tools/city-name-generator/): Get names for towns, fantasy cities and ports.
+- [Ship Name Generator](https://smartgenerator.org/tools/ship-name-generator/): Blend two names into one ship name.
 
 ### QR & Barcode
 - [All qr & barcode](https://smartgenerator.org/category/qr/): Make QR codes and barcodes in seconds. Save them as PNG, SVG or PDF.
@@ -62,6 +64,8 @@ SmartGenerator.org has 46 tools in 10 groups. Every tool page puts the working t
 - [Minecraft Circle Generator](https://smartgenerator.org/tools/minecraft-circle-generator/): See a block-by-block circle plan for any size.
 - [Catan Board Generator](https://smartgenerator.org/tools/catan-board-generator/): Make a random Catan board with 6 and 8 kept apart.
 - [Tambola Number Generator](https://smartgenerator.org/tools/tambola-number-generator/): Call tambola numbers from 1 to 90 with no repeats.
+- [Random Pokemon Generator](https://smartgenerator.org/tools/random-pokemon-generator/): Pick random Pokemon from Generation 1, 2 and 3.
+- [Incorrect Quotes Generator](https://smartgenerator.org/tools/incorrect-quotes-generator/): Make funny dialogues for any characters or friends.
 
 ### Study & Chart Tools
 - [All study & chart tools](https://smartgenerator.org/category/study/): Make citations and charts for school, work and reports.
