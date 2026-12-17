@@ -1,0 +1,96 @@
+# SmartGenerator
+
+> Free online generators and tools that run in your browser: random pickers, text and font styles, name ideas, QR codes and barcodes, charts, games and more. No sign-up. What you type stays on your device.
+
+SmartGenerator.org has 46 tools in 10 groups. Every tool page puts the working tool first, then a plain-English guide with the formula, worked examples, tips, FAQ and a short disclaimer. Results can be copied or saved as PNG, PDF, SVG or TXT where it makes sense. Tools do not use AI or secret data: they use simple formulas and word lists, which each page explains.
+
+## Tools
+
+### Random Generators
+- [All random generators](https://smartgenerator.org/category/random/): Pick numbers, items and winners by chance. Fair, fast and free.
+- [Random Number Generator 1-100](https://smartgenerator.org/tools/random-number-generator/): Get fair random numbers from 1 to 100 or any range you choose.
+- [Coin Flip Generator](https://smartgenerator.org/tools/coin-flip-generator/): Flip a fair coin. Heads or tails in a click.
+- [Dice Roller](https://smartgenerator.org/tools/dice-roller/): Roll up to 20 dice. Pick d4 to d100.
+- [Random Letter Generator](https://smartgenerator.org/tools/random-letter-generator/): Pick random letters from A to Z.
+- [Random Team Generator](https://smartgenerator.org/tools/random-team-generator/): Paste names and get fair random teams in a second.
+- [Random Country Generator](https://smartgenerator.org/tools/random-country-generator/): Pick random countries from any continent.
+- [Yes or No Generator](https://smartgenerator.org/tools/yes-or-no-generator/): Ask a question and get a random yes or no.
+- [Random Object Generator](https://smartgenerator.org/tools/random-object-generator/): Pick random everyday objects for drawing, writing and games.
+- [Random Date Generator](https://smartgenerator.org/tools/random-date-generator/): Pick random dates between any two dates.
+- [Number Generator Wheel](https://smartgenerator.org/tools/number-generator-wheel/): Spin a wheel for a random number or a name.
+
+### Text & Font Generators
+- [All text & font generators](https://smartgenerator.org/category/text/): Turn plain words into stylish text for bios, names and posts.
+- [Cursive Generator](https://smartgenerator.org/tools/cursive-text-generator/): Change plain text into stylish cursive. Copy and paste it anywhere.
+- [Bold Font Generator](https://smartgenerator.org/tools/bold-text-generator/): Turn plain text into bold letters you can paste anywhere.
+- [Italic Font Generator](https://smartgenerator.org/tools/italic-text-generator/): Make slanted text you can paste into any app.
+- [Upside Down Text Generator](https://smartgenerator.org/tools/upside-down-text-generator/): Flip your words upside down. Copy and paste them.
+- [Tiny Text Generator](https://smartgenerator.org/tools/tiny-text-generator/): Make small, raised and lowered text you can paste.
+- [ASCII Art Generator](https://smartgenerator.org/tools/ascii-art-generator/): Turn a picture into text art you can copy.
+- [Cursed Text Generator](https://smartgenerator.org/tools/cursed-text-generator/): Turn plain words into creepy, glitchy cursed text.
+- [Gothic Text Generator](https://smartgenerator.org/tools/gothic-text-generator/): Turn your words into gothic fraktur letters.
+- [Cool Text Generator](https://smartgenerator.org/tools/cool-text-generator/): Turn your words into 18 cool, stylish text styles.
+
+### Password & Security
+- [All password & security](https://smartgenerator.org/category/security/): Make strong passwords on your device. Nothing is sent to us.
+- [Random Password Generator](https://smartgenerator.org/tools/password-generator/): Create strong random passwords. Works in your browser only.
+
+### Age & Generation
+- [All age & generation](https://smartgenerator.org/category/age/): Find your generation, its years and its name.
+- [What Generation Am I?](https://smartgenerator.org/tools/generation-calculator/): Enter your birth year. Learn your generation and its years.
+
+### Name Generators
+- [All name generators](https://smartgenerator.org/category/names/): Get fresh name ideas for characters, pets, games and projects.
+- [Fantasy Name Generator](https://smartgenerator.org/tools/fantasy-name-generator/): Get unique names for heroes, elves and wizards.
+- [Dragon Name Generator](https://smartgenerator.org/tools/dragon-name-generator/): Get strong, fiery names for dragons.
+- [Cute Name Generator](https://smartgenerator.org/tools/cute-name-generator/): Get sweet names for pets, nicknames and bios.
+- [Warrior Cat Name Generator](https://smartgenerator.org/tools/warrior-cat-name-generator/): Get brave names for clan cats and pets.
+- [Gamertag Generator](https://smartgenerator.org/tools/gamertag-generator/): Get cool, cute and fantasy gamertags in one click.
+- [Band Name Generator](https://smartgenerator.org/tools/band-name-generator/): Get cool and catchy band name ideas in one click.
+- [Superhero Name Generator](https://smartgenerator.org/tools/superhero-name-generator/): Get cool superhero names with a power idea.
+- [City Name Generator](https://smartgenerator.org/tools/city-name-generator/): Get names for towns, fantasy cities and ports.
+
+### QR & Barcode
+- [All qr & barcode](https://smartgenerator.org/category/qr/): Make QR codes and barcodes in seconds. Save them as PNG, SVG or PDF.
+- [QR Code Generator](https://smartgenerator.org/tools/qr-code-generator/): Make a QR code for a link, Wi-Fi, UPI or text. Save it as PNG, SVG or PDF.
+- [Barcode Generator](https://smartgenerator.org/tools/barcode-generator/): Make EAN-13, ISBN and Code 128 barcodes. Save as PNG, SVG or PDF.
+
+### Party & Game Generators
+- [All party & game generators](https://smartgenerator.org/category/games/): Get words and ideas for party games. Never run out of ideas again.
+- [Pictionary Word Generator & Charades Generator](https://smartgenerator.org/tools/pictionary-word-generator/): Random words for Pictionary and charades with a built-in timer.
+- [Truth or Dare Generator](https://smartgenerator.org/tools/truth-or-dare-generator/): Get fun truths and safe dares for family and friends.
+- [Minecraft Circle Generator](https://smartgenerator.org/tools/minecraft-circle-generator/): See a block-by-block circle plan for any size.
+- [Catan Board Generator](https://smartgenerator.org/tools/catan-board-generator/): Make a random Catan board with 6 and 8 kept apart.
+- [Tambola Number Generator](https://smartgenerator.org/tools/tambola-number-generator/): Call tambola numbers from 1 to 90 with no repeats.
+
+### Study & Chart Tools
+- [All study & chart tools](https://smartgenerator.org/category/study/): Make citations and charts for school, work and reports.
+- [MLA Format Generator](https://smartgenerator.org/tools/citation-generator/): Make APA, MLA and Harvard references for websites, books and articles.
+- [Pie Chart Generator](https://smartgenerator.org/tools/pie-chart-generator/): Turn a list of numbers into a clean pie or donut chart.
+- [Seating Chart Generator](https://smartgenerator.org/tools/seating-chart-generator/): Paste names and get a random seating chart by table.
+
+### Utility & Fun Tools
+- [All utility & fun tools](https://smartgenerator.org/category/util/): Handy online tools for sound, codes and quick everyday jobs.
+- [Frequency Generator & Online Tone Generator](https://smartgenerator.org/tools/frequency-generator/): Play any tone from 20 Hz to 20,000 Hz in your browser.
+- [Morse Code Generator](https://smartgenerator.org/tools/morse-code-generator/): Turn text into Morse code and back. Play the sound.
+- [Discord Timestamp Generator](https://smartgenerator.org/tools/discord-timestamp-generator/): Pick a date and time. Copy a Discord timestamp code.
+- [UUID Generator](https://smartgenerator.org/tools/uuid-generator/): Make random UUIDs and GUIDs in your browser.
+
+### Social & Content Tools
+- [All social & content tools](https://smartgenerator.org/category/social/): Tools that help you write tags and titles for videos and posts.
+- [Tag Generator for YouTube](https://smartgenerator.org/tools/youtube-tag-generator/): Turn a video title into a list of tags and hashtags.
+- [Instagram Bio Generator](https://smartgenerator.org/tools/instagram-bio-generator/): Get Instagram bio ideas that fit your name and interests.
+- [Instagram Name Generator](https://smartgenerator.org/tools/instagram-name-generator/): Get Instagram username ideas from your name and topic.
+
+## About the site
+
+- [About SmartGenerator](https://smartgenerator.org/about/): Learn who we are and why we build simple online generators.
+- [Privacy Policy](https://smartgenerator.org/privacy-policy/): How SmartGenerator handles data, cookies and advertising.
+- [Terms of Use](https://smartgenerator.org/terms/): The rules for using SmartGenerator.
+- [Disclaimer](https://smartgenerator.org/disclaimer/): Important notes about the tools and content on SmartGenerator.
+- [Contact](https://smartgenerator.org/contact/): Send a question, a tool idea or feedback.
+
+## Optional
+
+- [Sitemap](https://smartgenerator.org/sitemap.xml): Every page with its last-modified date.
+- [Home page](https://smartgenerator.org/): All tools grouped by category, with a guide to the site.
