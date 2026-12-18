@@ -20,7 +20,7 @@ function card(){const r=R,t=document.createElement('canvas');t.width=900;t.heigh
 c.fillStyle='#0d2b2a';c.font='bold 30px sans-serif';let y=120;c.fillText(r.title,30,y);y+=50;
 if(r.big){c.fillStyle='#0b7a75';c.font='bold 34px sans-serif';y=wrap(c,r.big,30,y,840,44)+10}
 if(r.img){const k=r.img,s=Math.min(1,600/k.width);c.drawImage(k,30,y-20,k.width*s,k.height*s);y+=k.height*s+10}
-c.fillStyle='#0d2b2a';c.font='22px sans-serif';r.lines.forEach(l=>{y=wrap(c,pl(l),30,y,840,32)});
+c.fillStyle='#0d2b2a';c.font='22px sans-serif';(r.cardLines||r.lines).forEach(l=>{y=wrap(c,pl(l),30,y,840,32)});
 if(r.chart){const k=document.createElement('canvas');k.width=700;k.height=250;chart(k,r.chart.labels,r.chart.values,'#0d2b2a');c.drawImage(k,100,y+10);y+=270}
 c.fillStyle='#4f6b69';c.font='16px sans-serif';c.fillText('Made with smartgenerator.org',30,y+30);y+=60;
 const f=document.createElement('canvas');f.width=900;f.height=y;f.getContext('2d').drawImage(t,0,0);return f}
