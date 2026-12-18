@@ -2,7 +2,7 @@
 
 > Free online generators and tools that run in your browser: random pickers, text and font styles, name ideas, QR codes and barcodes, charts, games and more. No sign-up. What you type stays on your device.
 
-SmartGenerator.org has 54 tools in 10 groups. Every tool page puts the working tool first, then a plain-English guide with the formula, worked examples, tips, FAQ and a short disclaimer. Results can be copied or saved as PNG, PDF, SVG or TXT where it makes sense. Tools do not use AI or secret data: they use simple formulas and word lists, which each page explains.
+SmartGenerator.org has 58 tools in 10 groups. Every tool page puts the working tool first, then a plain-English guide with the formula, worked examples, tips, FAQ and a short disclaimer. Results can be copied or saved as PNG, PDF, SVG or TXT where it makes sense. Tools do not use AI or secret data: they use simple formulas and word lists, which each page explains.
 
 ## Tools
 
@@ -32,6 +32,7 @@ SmartGenerator.org has 54 tools in 10 groups. Every tool page puts the working t
 - [Cursed Text Generator](https://smartgenerator.org/tools/cursed-text-generator/): Turn plain words into creepy, glitchy cursed text.
 - [Gothic Text Generator](https://smartgenerator.org/tools/gothic-text-generator/): Turn your words into gothic fraktur letters.
 - [Cool Text Generator](https://smartgenerator.org/tools/cool-text-generator/): Turn your words into 18 cool, stylish text styles.
+- [Anagram Generator](https://smartgenerator.org/tools/anagram-generator/): Scramble letters and check if two texts are anagrams.
 
 ### Password & Security
 - [All password & security](https://smartgenerator.org/category/security/): Make strong passwords on your device. Nothing is sent to us.
@@ -70,6 +71,7 @@ SmartGenerator.org has 54 tools in 10 groups. Every tool page puts the working t
 - [Headcanon Generator](https://smartgenerator.org/tools/headcanon-generator/): Get fun headcanon ideas for any character.
 - [Random Character Generator](https://smartgenerator.org/tools/random-character-generator/): Get a full random character for a story or a game.
 - [Random Trivia Generator](https://smartgenerator.org/tools/random-trivia-generator/): Get random trivia questions with hidden answers.
+- [Crossword Puzzle Generator](https://smartgenerator.org/tools/crossword-puzzle-generator/): Make a printable crossword from your own words and clues.
 
 ### Study & Chart Tools
 - [All study & chart tools](https://smartgenerator.org/category/study/): Make citations and charts for school, work and reports.
@@ -83,12 +85,14 @@ SmartGenerator.org has 54 tools in 10 groups. Every tool page puts the working t
 - [Morse Code Generator](https://smartgenerator.org/tools/morse-code-generator/): Turn text into Morse code and back. Play the sound.
 - [Discord Timestamp Generator](https://smartgenerator.org/tools/discord-timestamp-generator/): Pick a date and time. Copy a Discord timestamp code.
 - [UUID Generator](https://smartgenerator.org/tools/uuid-generator/): Make random UUIDs and GUIDs in your browser.
+- [String Art Generator](https://smartgenerator.org/tools/string-art-generator/): Make nail and thread patterns with the nail numbers.
 
 ### Social & Content Tools
 - [All social & content tools](https://smartgenerator.org/category/social/): Tools that help you write tags and titles for videos and posts.
 - [Tag Generator for YouTube](https://smartgenerator.org/tools/youtube-tag-generator/): Turn a video title into a list of tags and hashtags.
 - [Instagram Bio Generator](https://smartgenerator.org/tools/instagram-bio-generator/): Get Instagram bio ideas that fit your name and interests.
 - [Instagram Name Generator](https://smartgenerator.org/tools/instagram-name-generator/): Get Instagram username ideas from your name and topic.
+- [YouTube Subscribe Link Generator](https://smartgenerator.org/tools/youtube-subscribe-link-generator/): Make a YouTube link that asks viewers to subscribe.
 
 ## About the site
 
